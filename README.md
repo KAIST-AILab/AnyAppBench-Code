@@ -25,6 +25,8 @@ comes from an app-specific verifier that reads real device state.
 7. [Failure analysis](#7-failure-analysis)
 8. [Reporting](#8-reporting)
 9. [Testing](#9-testing)
+10. [Further documentation](#10-further-documentation)
+11. [License and acknowledgements](#11-license-and-acknowledgements)
 
 ---
 
@@ -367,3 +369,30 @@ The tests that matter most for experimental validity:
   labelling matches runtime state.
 - `scripts/verify_catbench_task_support.py` — that the profiles only schedule registered,
   non-placeholder task classes.
+
+---
+
+## 10. Further documentation
+
+| Document | Covers |
+| --- | --- |
+| [`app_generalization.md`](benchmark/docs/app_generalization.md) | the cross-app extension to AndroidWorld |
+| [`tasks_guide.md`](benchmark/docs/tasks_guide.md) | adding new tasks and validators |
+| [`storage_profiles/`](benchmark/docs/storage_profiles/README.md) | app storage profiles and per-category validators |
+| [`failure_mode_analysis.md`](benchmark/docs/failure_mode_analysis.md) | classifying failed episodes |
+| [`judge_validation_runbook.md`](benchmark/docs/judge_validation_runbook.md) | measuring the failure judge against human labels |
+| [`docker_server_scrcpy_guide.md`](benchmark/docs/docker_server_scrcpy_guide.md) | running the Docker server and viewing the emulator |
+| [`docker_avd_snapshot_hook.md`](benchmark/docs/docker_avd_snapshot_hook.md) | the AVD snapshot hook used by frozen schedules |
+
+[`task_breakdown_condition.md`](benchmark/docs/task_breakdown_condition.md) describes a
+superseded sub-goal pipeline and is kept for reference only. Follow
+[section 5.2](#52-c2--sub-goal-augmented-execution) for C2 runs.
+
+---
+
+## 11. License and acknowledgements
+
+AnyAppBench builds on [AndroidWorld](https://github.com/google-research/android_world)
+([paper](https://arxiv.org/abs/2405.14573)). The code under `benchmark/` is distributed
+with the Apache License 2.0; see [`benchmark/LICENSE`](benchmark/LICENSE). The benchmarked
+applications are third-party software and remain subject to their own licenses.
