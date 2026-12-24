@@ -14,6 +14,18 @@ comes from an app-specific verifier that reads real device state.
 > environment variables (`CATBENCH_*`), directory names and result ledgers. Treat
 > `CATBench` and `AnyAppBench` as the same thing.
 
+## Contents
+
+1. [Benchmark at a glance](#1-benchmark-at-a-glance)
+2. [Repository layout](#2-repository-layout)
+3. [Setup](#3-setup)
+4. [Task model and conventions](#4-task-model-and-conventions)
+5. [The two execution conditions](#5-the-two-execution-conditions)
+6. [Running evaluations](#6-running-evaluations)
+7. [Failure analysis](#7-failure-analysis)
+8. [Reporting](#8-reporting)
+9. [Testing](#9-testing)
+
 ---
 
 ## 1. Benchmark at a glance
