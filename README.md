@@ -152,6 +152,17 @@ mode `0600`. Nothing in this repository should ever contain a literal key. Load 
 set -a && source benchmark/configs/catbench.env && set +a
 ```
 
+The file is not shipped, so create it yourself with one `NAME=value` per line. Set only
+the variables your run needs:
+
+| Variable | Used for |
+| --- | --- |
+| `GEMINI_API_KEY` or `GCP_API_KEY` | Gemini agents, Gemini C2 plans, the Gemini failure judge |
+| `OPENAI_API_KEY` | OpenAI agents and OpenAI C2 plans |
+| `ANTHROPIC_API_KEY` or `CLAUDE_PROXY_API_KEY` | Claude agents |
+| `QWEN_C2_API_KEY`, `QWEN_C2_BASE_URL` | Qwen C2 plans (no public default endpoint) |
+| `FAILURE_JUDGE_API_KEY`, `FAILURE_JUDGE_BASE_URL` | the Qwen failure re-judge; also override the main judge's key and endpoint |
+
 ---
 
 ## 4. Task model and conventions
